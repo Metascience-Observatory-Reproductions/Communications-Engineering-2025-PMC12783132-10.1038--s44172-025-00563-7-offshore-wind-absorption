@@ -1,0 +1,121 @@
+row,page,Wind Farm,stream_position,published,generated,diff
+1,32,Fujian Ningde Xiapu Offshore Wind Farm Area A,120,90.92,95.91696139647657,-5.00e+00
+2,32,Fujian Ningde Xiapu Offshore Wind Farm Area C,121,96.71,96.71482169931144,-4.82e-03
+3,32,Fujian Ningde Xiapu Offshore Wind Farm Area D,122,91.51,91.51203127474678,-2.03e-03
+4,32,"China Resources Power Lianjiang Offshore 700,000 kW Wind Farm Project",123,89.64,89.6404673207491,-4.67e-04
+5,32,Fujian Ningde Xiapu Offshore Wind Farm Area B,124,90.70,90.70141646287748,-1.42e-03
+6,32,Matsu Island Offshore Wind Project,125,92.49,92.4939700976363,-3.97e-03
+7,32,Fujian Changle Offshore Wind Farm Area A,126,96.01,96.01213289330245,-2.13e-03
+8,32,Fujian Changle Offshore Wind Farm Area C,127,96.40,96.39657524930709,3.42e-03
+9,32,Fujian Pingtan Changjiang'ao 185MW Offshore Wind Farm,128,88.71,88.71256917478073,-2.57e-03
+10,32,Fuzhou Haitan Strait Offshore Wind Farm,129,93.25,93.2467257231981,3.27e-03
+11,32,Fuzhou Xinghua Bay Phase II Offshore Wind Farm Demonstration Site,130,92.41,92.40669902833902,3.30e-03
+12,32,Fuzhou Xinghua Bay Phase I Offshore Wind Farm Demonstration Site,131,90.65,90.64897029423658,1.03e-03
+13,32,Fujian Pingtan Offshore Wind Farm,132,89.73,89.72878830600315,1.21e-03
+14,32,Fujian Pingtan Cross-Strait Railway and Road Bridge Lighting Engineering Distributed Wind Farm,133,91.69,91.68853654263266,1.46e-03
+15,32,Fujian Pingtan Dalian Offshore Wind Farm,134,97.13,97.13618733521268,-6.19e-03
+16,32,Putian Nanri Island Offshore Wind Farm Phase I Area A,135,91.56,91.5588263881868,1.17e-03
+17,32,Fujian Putian Shicheng Offshore Wind Farm,136,93.32,93.3191155956903,8.84e-04
+18,32,Putian Nanri Island Offshore Wind Farm Phase I Area B,137,94.98,94.9771706300566,2.83e-03
+19,32,"Putian Pinghai Bay DE Area (400,000 kW) Wind Farm Project",138,91.92,91.92266642141365,-2.67e-03
+20,32,Fujian Zhangpu Liu'ao Offshore Wind Farm Area F,139,97.39,97.39603874448865,-6.04e-03
+21,32,Three Gorges Fujian Zhangpu Liu'ao Offshore Wind Farm Phase II Project,140,97.31,97.312025654479,-2.03e-03
+22,32,Fujian Zhangpu Liu'ao Offshore Wind Farm Area D,141,90.91,90.91604066242829,-6.04e-03
+23,32,Fujian Zhangpu Liu'ao Offshore Wind Farm Area E,142,93.12,93.12523655303147,-5.24e-03
+24,32,Jiangsu Dafeng H1# Offshore Wind Farm,143,91.36,91.35790478835094,2.10e-03
+25,32,Jiangsu Qidong H1# Offshore Wind Farm Project,144,91.21,91.21356444939721,-3.56e-03
+26,32,Jiangsu Qidong H2# Offshore Wind Farm Project,145,88.98,88.9819825261908,-1.98e-03
+27,32,Jiangsu Qidong H3# Offshore Wind Farm Project,146,94.13,94.13607900581908,-6.08e-03
+28,32,Longyuan Huanghua Rudong Offshore Wind Power Nantong C4# 200MW Power Generation Project,147,93.17,93.17411120905976,-4.11e-03
+29,32,Longyuan Rudong Intertidal Demonstration Wind Farm 50MW Expansion Project,148,89.11,89.11330876124991,-3.31e-03
+30,32,Longyuan Rudong Intertidal Demonstration Wind Farm 150MW Power Generation Project,149,91.16,91.1578181781295,2.18e-03
+31,32,Tong Rudong Intertidal Wind Farm 30MW Power Generation Project,150,96.82,96.82439297369989,-4.39e-03
+32,32,Jiangjiasha (H1) Offshore Wind Project,151,90.80,90.80605701600275,-6.06e-03
+33,32,Jiangsu Jiangjiasha (H2#) 300MW Offshore Wind Farm Project,152,89.95,89.95405384882102,-4.05e-03
+34,32,Jiangsu Zhugensha (H2#) 300MW Offshore Wind Farm Project,153,93.05,93.05507484249807,-5.07e-03
+35,32,Jiangsu Zhugensha H1# Offshore Wind Farm,154,97.52,97.52085408699541,-8.54e-04
+36,32,Jiangsu Rudong Lingyang Wind Farm,155,90.83,90.82849744360351,1.50e-03
+37,32,Jiangsu Rudong H7# Offshore Wind Farm,156,94.70,94.69921992665292,7.80e-04
+38,32,Jiangsu Rudong H5# Offshore Wind Farm,157,95.50,95.50457653795846,-4.58e-03
+39,32,Three Gorges New Energy Jiangsu Rudong H6 (400MW) Offshore Wind Project,158,90.79,90.7887378959316,1.26e-03
+40,32,Jiangsu Rudong H3 Offshore Wind Farm Project,159,95.20,95.20394713750674,-3.95e-03
+41,32,Jiangsu Rudong H4# Offshore Wind Farm,160,91.96,91.96004819447329,-4.82e-05
+42,32,China Hydropower Rudong Intertidal Demonstration Wind Farm 50MW Expansion Project,161,94.34,94.34075247534221,-7.52e-04
+43,32,Three Gorges New Energy Jiangsu Rudong H10 (400MW) Offshore Wind Project,162,94.35,94.35176739684806,-1.77e-03
+44,32,CGN Rudong Offshore Wind Project,163,93.47,93.47197215667283,-1.97e-03
+45,32,CGN Jiangsu Rudong H8# (300MW) Offshore Wind Project,164,89.46,89.46260793048968,-2.61e-03
+46,32,Huaneng Rudong Baxianjiao 300MW Offshore Wind Farm Project,165,96.17,96.16772246030315,2.28e-03
+47,32,Dongtai Phase IV (H2) 300MW Offshore Wind Farm,166,91.54,91.53702058474563,2.98e-03
+48,32,Rudong H13 Offshore Wind Project,167,90.33,90.3286665935987,1.33e-03
+49,32,Jiangsu Dongtai 200MW Offshore Wind Project (Jiangsu Guangheng),168,89.02,89.01697627399288,3.02e-03
+50,32,Jiangsu Dafeng H13 Offshore Wind Project,169,93.97,93.96803648869418,1.96e-03
+51,32,Jiangsu Rudong H14# Offshore Wind Farm Project,170,93.75,94.74807925658055,-9.98e-01
+52,32,Jiangsu Rudong H15# Offshore Wind Farm,171,88.80,88.7992904603507,7.10e-04
+53,32,Jiangsu Rudong H2# Offshore Wind Farm Project,172,93.26,93.25883752469353,1.16e-03
+54,32,GCL Rudong H1-2# Offshore Wind Farm Project,173,90.69,90.68846197678144,1.54e-03
+55,32,Jiangsu Dafeng H9 Offshore Wind Farm,174,94.46,94.45655511368506,3.44e-03
+56,32,Jiangsu Sheyang Offshore Southern Area H3 Wind Farm,175,90.22,90.21929786104494,7.02e-04
+57,32,Yancheng Guoneng Dafeng H5# 200MW Offshore Wind Farm,176,94.87,94.8684396429222,1.56e-03
+58,33,Longyuan Jiangsu Dafeng H7 Offshore Wind Project,177,92.13,92.13061811670484,-6.18e-04
+59,33,Longyuan Jiangsu Dafeng H6# 300MW Offshore Wind Project,178,97.08,97.08056989863061,-5.70e-04
+60,33,Longyuan Jiangsu Dafeng H4# 300MW Offshore Wind Farm,179,89.89,89.88768849731395,2.31e-03
+61,33,Longyuan Sheyang Offshore Southern Area H2-1# 100MW Wind Farm,180,91.72,91.71959715945233,4.03e-04
+62,33,Jiangsu Dafeng H8-2 Offshore Wind Farm,181,89.67,89.67126169116531,-1.26e-03
+63,33,Longyuan Sheyang H2# 300MW Offshore Wind Farm,182,96.97,96.97224256450707,-2.24e-03
+64,33,Jiangsu Dafeng H8-1 Offshore Wind Farm,183,96.54,96.54605418042884,-6.05e-03
+65,33,Jiangsu Dafeng H16 Offshore Wind Project,184,90.97,90.9714746494364,-1.47e-03
+66,33,Jiangsu Dafeng H2# Offshore Wind Farm,185,94.59,94.58985641430762,1.44e-04
+67,33,Jiangsu Dafeng H3# Offshore Wind Farm,186,96.00,96.00499980181095,-5.00e-03
+68,33,Sheyang Offshore Southern Area H4# 300MW Wind Farm,187,93.65,93.64680730439517,3.19e-03
+69,33,Sheyang Offshore Southern Area H5# Wind Farm,188,93.42,93.41685520520406,3.14e-03
+70,33,Jiangsu Dafeng H10 Offshore Wind Farm,189,90.83,90.82667061810407,3.33e-03
+71,33,Sheyang Offshore Southern Area H1# 300MW Wind Farm,190,89.49,89.4879249102531,2.08e-03
+72,33,Jiangsu Dafeng H12 Offshore Wind Project,191,96.72,96.72494182157995,-4.94e-03
+73,33,Jiangsu Dafeng H15 Offshore Wind Farm,192,94.76,96.75376251446998,-1.99e+00
+74,33,Jiangsu Dafeng H17 Offshore Wind Farm,193,94.35,94.34791311545942,2.09e-03
+75,33,Jiangsu Dafeng H11 Offshore Wind Farm,194,91.70,91.70126811943831,-1.27e-03
+76,33,Huaneng Jiangsu Dafeng Expansion 100MW Offshore Wind Project,195,91.79,91.79288617151396,-2.89e-03
+77,33,Xiangshui Yangtze River Wind Power Yancheng C1# 12.5MW Power Generation Project,196,95.18,95.18360110983215,-3.60e-03
+78,33,SPIC Jiangsu Binhai North H2# 400MW Offshore Wind Project,197,96.72,96.7239923395732,-3.99e-03
+79,33,Jiangsu Binhai 300MW Offshore Wind Project,198,96.63,96.63377781838606,-3.78e-03
+80,33,Jiangsu Binhai North Area H1# Offshore Wind Farm,199,95.67,95.66887991271862,1.12e-03
+81,33,Jiangsu Binhai Southern Area H3# 300MW Offshore Wind Farm,200,94.43,94.4282848153886,1.72e-03
+82,33,Guanyun 300MW Offshore Wind Farm,201,89.41,89.40725968495545,2.74e-03
+83,33,China Three Gorges Jiangsu Xiangshui Offshore Wind Farm,202,90.10,90.10465842685153,-4.66e-03
+84,33,Hengsha Offshore Wind Phase I Project,203,96.74,96.73698769674372,3.01e-03
+85,33,Shanghai Far Offshore Wind Farm Area 4# Project,204,94.11,94.10786153693631,2.14e-03
+86,33,Shanghai Far Offshore Wind Farm Area 3# Project,205,88.73,88.73277346454967,-2.77e-03
+87,33,Shanghai Far Offshore Wind Farm Area 2# Project,206,89.56,89.5632438857943,-3.24e-03
+88,33,Shanghai Far Offshore Wind Farm Area 1# Project,207,94.62,94.6215159219725,-1.52e-03
+89,33,Chongming Offshore Wind Phase I Project,208,88.69,88.69555425461597,-5.55e-03
+90,33,Jinshan Offshore Wind Farm Phase II Project,209,90.10,90.09727246275749,2.73e-03
+91,33,Fengxian Offshore Wind Farm Phase IV Project,210,93.59,93.58860410429928,1.40e-03
+92,33,Fengxian Offshore Wind Farm Phase II Project,211,94.88,94.87705677923424,2.94e-03
+93,33,Donghai Bridge Offshore Wind Farm Phase III Project,212,94.52,94.51765133552341,2.35e-03
+94,33,Shanghai 800MW Offshore Wind Project,213,90.67,90.66842378514504,1.58e-03
+95,33,Shanghai Lingang Offshore Wind Farm Phase II,214,95.06,95.05961299212782,3.87e-04
+96,33,Shanghai Lingang Offshore Wind Farm Phase I,215,90.78,90.78524178747121,-5.24e-03
+97,33,Shanghai 800MW Offshore Wind Project,216,91.58,91.57859728343341,1.40e-03
+98,33,Shanghai 800MW Offshore Wind Project,217,95.37,95.36842264606223,1.58e-03
+99,33,Shanghai Fengxian Offshore Wind Farm,218,94.50,94.49669609142494,3.30e-03
+100,33,Shanghai Jinshan Offshore Wind Farm Phase I,219,96.29,96.2930106944476,-3.01e-03
+101,33,Zhejiang Jiaxing 2 Offshore Wind Farm,220,94.57,94.5685160307031,1.48e-03
+102,33,"Zhejiang Shengsi 5#, 6# Offshore Wind Farm",221,93.76,93.76477743001925,-4.78e-03
+103,33,Zhejiang Shengsi 2 Offshore Wind Farm,222,89.49,89.49307291045284,-3.07e-03
+104,33,Zhejiang Daishan 4 Offshore Wind Farm (Phase I),223,91.96,91.95944222753491,5.58e-04
+105,33,Zhejiang Daishan 1 Offshore Wind Farm,224,91.04,91.03682130913553,3.18e-03
+106,33,Zhejiang Jiaxing 1 Offshore Wind Farm,225,90.84,90.84590679041176,-5.91e-03
+107,33,Zhejiang Huaneng Xiangshan Tuci Offshore Wind Farm,226,97.41,97.40709499277202,2.91e-03
+108,33,Zhejiang Putuo 6 Offshore Wind Farm,227,92.19,92.18787952200086,2.12e-03
+109,33,Zhejiang Taizhou 1 Offshore Wind Farm,228,96.68,96.67841899659402,1.58e-03
+110,33,Zhejiang Xiangshan 1 Offshore Wind Farm Phase I,229,94.33,94.33024763397538,-2.48e-04
+111,33,Zhejiang Xiangshan 1 Offshore Wind Farm Phase II,230,95.80,95.80330173187484,-3.30e-03
+112,33,Huaneng Yuhuan 2 Offshore Wind Project,231,93.17,93.17373383794674,-3.73e-03
+113,33,Zhejiang Ruian 2 Offshore Wind Farm,232,93.84,93.84213496163724,-2.13e-03
+114,33,Zhejiang Yuhuan Offshore Wind Farm,233,93.08,93.08265924436978,-2.66e-03
+115,33,Zhejiang Dongtou 1 Offshore Wind Farm,234,90.41,90.4071868901824,2.81e-03
+116,33,Zhejiang Pingyang 1 Offshore Wind Farm,235,95.15,95.15206903735356,-2.07e-03
+117,33,Zhejiang Ruian 1 Offshore Wind Farm,236,91.18,91.1769512619677,3.05e-03
+118,33,Zhejiang Cangnan 1 Offshore Wind Farm,237,88.87,88.8688436978831,1.16e-03
+119,33,Zhejiang Cangnan 2 Offshore Wind Farm,238,94.46,94.45925066316451,7.49e-04
+120,33,Zhejiang Cangnan 4 Offshore Wind Farm,239,90.24,90.24399611466345,-4.00e-03
